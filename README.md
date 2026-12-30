@@ -2,7 +2,7 @@
 
 지하차도 카메라 사진을 AI가 **정상·주의·경고·위험**으로 판정하면, 관리자에게 경보를 보내고 대응까지 기록하는 시스템입니다.
 
-> 4인 팀 캡스톤 · 2026년 2학기 · **조동현: 백엔드, DB, Azure 운영 담당**
+> 4인 팀 캡스톤 · 2026년 2학기 · **백엔드, DB, Azure 운영 담당**
 
 ![Java 17](https://img.shields.io/badge/Java%2017-B45309?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3F6212?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 
